@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-20",
+  "lastUpdated": "2026-11-23",
   "categories": [
     "真实世界研究",
     "临床试验",
@@ -13,6 +13,17 @@
   "literature": [
     {
       "id": 81,
+      "pmid": "43062786",
+      "title": "Correction: Positioning Cenobamate in the Treatment Algorithm of Focal Epilepsy: Seizure Control and Benefits Beyond Seizures.",
+      "authors": "Toledo M, et al.",
+      "journal": "Neurology and therapy",
+      "date": "2026-11-20",
+      "category": "其他",
+      "year": 2026,
+      "summary": "cenobamate相关研究。"
+    },
+    {
+      "id": 82,
       "pmid": "43042732",
       "title": "Real-world safety profiles of newer antiseizure medications: A pharmacovigilance study based on FDA Adverse Event Reporting System database.",
       "authors": "He Z, et al.",
@@ -23,7 +34,7 @@
       "summary": "安全性数据，儿童人群数据。"
     },
     {
-      "id": 82,
+      "id": 83,
       "pmid": "43037523",
       "title": "Cenobamate in brain tumor-related epilepsy: A multicenter real-world experience.",
       "authors": "Romozzi M, et al.",
