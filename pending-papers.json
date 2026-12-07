@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-07",
   "categories": [
     "真实世界研究",
     "临床试验",
@@ -13,36 +13,80 @@
   "literature": [
     {
       "id": 81,
-      "pmid": "43062786",
-      "title": "Correction: Positioning Cenobamate in the Treatment Algorithm of Focal Epilepsy: Seizure Control and Benefits Beyond Seizures.",
-      "authors": "Toledo M, et al.",
-      "journal": "Neurology and therapy",
-      "date": "2026-11-20",
-      "category": "其他",
+      "pmid": "43125985",
+      "title": "Suicidal ideation during cenobamate initiation and titration: a case series from a tertiary epilepsy center.",
+      "authors": "Nathan CL, et al.",
+      "journal": "Epilepsy & behavior : E&B",
+      "date": "2026-12-02",
+      "category": "临床试验",
       "year": 2026,
-      "summary": "cenobamate相关研究。"
+      "summary": "真实世界/回顾性研究。保留率/停药率，药物相互作用/药代动力学。关键数据：23.5%, 3.5%, 22.2%。"
     },
     {
       "id": 82,
-      "pmid": "43042732",
-      "title": "Real-world safety profiles of newer antiseizure medications: A pharmacovigilance study based on FDA Adverse Event Reporting System database.",
-      "authors": "He Z, et al.",
-      "journal": "Epileptic disorders : international epilepsy journal with videotape",
-      "date": "2026-11-17",
+      "pmid": "43125979",
+      "title": "Beyond seizure control: Impact of cenobamate on psychiatric tolerability and treatment burden in drug-resistant focal epilepsy.",
+      "authors": "Tombini M, et al.",
+      "journal": "Epilepsy & behavior : E&B",
+      "date": "2026-12-02",
       "category": "真实世界研究",
       "year": 2026,
-      "summary": "安全性数据，儿童人群数据。"
+      "summary": "真实世界/回顾性研究。发作频率降低，无发作率，安全性数据。关键数据：57.5%, 50%, 27.5%。"
     },
     {
       "id": 83,
-      "pmid": "43037523",
-      "title": "Cenobamate in brain tumor-related epilepsy: A multicenter real-world experience.",
-      "authors": "Romozzi M, et al.",
-      "journal": "Epilepsia open",
-      "date": "2026-11-16",
+      "pmid": "42975768",
+      "title": "Long-Term Efficacy of Adjunctive Cenobamate by Focal Seizure Subtypes: Open-Label Extension of a Randomized Clinical Study in a Multinational Asian Population.",
+      "authors": "Yu P, et al.",
+      "journal": "Neurology and therapy",
+      "date": "2026-12",
+      "category": "临床试验",
+      "year": 2026,
+      "summary": "随机对照试验。发作频率降低，≥50%应答率，安全性数据。关键数据：50%, 84.5%, 83.0%。"
+    },
+    {
+      "id": 84,
+      "pmid": "42911505",
+      "title": "Clobazam Use in Epilepsy: An Old Story with a New Twist. A Narrative Review.",
+      "authors": "Gasparini S, Guerrini R",
+      "journal": "Neurology and therapy",
+      "date": "2026-12",
+      "category": "综述与Meta分析",
+      "year": 2026,
+      "summary": "药代动力学研究。安全性数据，药物相互作用/药代动力学，儿童人群数据。"
+    },
+    {
+      "id": 85,
+      "pmid": "42827227",
+      "title": "Cognitive Effects of Cenobamate as Compared to Perampanel: A Cross-Sectional Multicentre Study in 600 Patients.",
+      "authors": "Witt JA, et al.",
+      "journal": "CNS drugs",
+      "date": "2026-12",
+      "category": "安全性与耐受性",
+      "year": 2026,
+      "summary": "真实世界/回顾性研究。安全性数据。关键数据：48.5%。"
+    },
+    {
+      "id": 86,
+      "pmid": "42822340",
+      "title": "Cognitive Outcomes During Adjunctive Cenobamate Treatment in Patients with Drug-Resistant Epilepsy: An Interim Analysis of a Prospective Observational Study.",
+      "authors": "Ljung H, et al.",
+      "journal": "Epilepsy & behavior : E&B",
+      "date": "2026-12",
       "category": "真实世界研究",
       "year": 2026,
-      "summary": "真实世界/回顾性研究。发作频率降低，≥50%应答率，无发作率。关键数据：35%, 20%, 15%。"
+      "summary": "保留率/停药率。"
+    },
+    {
+      "id": 87,
+      "pmid": "42711635",
+      "title": "Cenobamate Improves Emotional Dysregulation, Impulsivity, and Apathy in Drug-Resistant Focal Epilepsy: A Longitudinal Neuropsychological Study.",
+      "authors": "Sammarra I, et al.",
+      "journal": "Neurology and therapy",
+      "date": "2026-12",
+      "category": "安全性与耐受性",
+      "year": 2026,
+      "summary": "≥50%应答率，无发作率，耐受性数据。关键数据：74%, 30%, 95%。"
     }
   ]
 }
