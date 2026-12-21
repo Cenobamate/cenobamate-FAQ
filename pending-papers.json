@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-21",
   "categories": [
     "真实世界研究",
     "临床试验",
@@ -13,25 +13,14 @@
   "literature": [
     {
       "id": 81,
-      "pmid": "43155282",
-      "title": "Safety of High-Dose Cenobamate Administration for the Management of Super-Refractory Status Epilepticus: A Case Series.",
-      "authors": "Zusman BE, et al.",
-      "journal": "Neurocritical care",
-      "date": "2026-12-08",
-      "category": "真实世界研究",
+      "pmid": "43194565",
+      "title": "Precision treatment in tuberous sclerosis complex: Targeted, pharmacological, and non-pharmacological innovations.",
+      "authors": "Zöllner JP, et al.",
+      "journal": "Epilepsia open",
+      "date": "2026-12-15",
+      "category": "特殊人群",
       "year": 2026,
-      "summary": "真实世界/回顾性研究。发作频率降低，安全性数据，药物相互作用/药代动力学。"
-    },
-    {
-      "id": 82,
-      "pmid": "43156731",
-      "title": "Transitioning From Novel to Conventional: Real World Data on Cenobamate in DEE: Is Borrowed Efficacy Enough?",
-      "authors": "Joshi C",
-      "journal": "Epilepsy currents",
-      "date": "2026-12-07",
-      "category": "真实世界研究",
-      "year": 2026,
-      "summary": "cenobamate相关研究。"
+      "summary": "关键数据：90%。"
     }
   ]
 }
